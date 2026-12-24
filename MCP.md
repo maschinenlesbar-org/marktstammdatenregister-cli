@@ -145,7 +145,7 @@ narrower options don't make it smaller. A failure is a tool error that says what
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/marktstammdatenregister-cli/blob/main/LICENSING.md)).
 Data: the Bundesnetzagentur's Marktstammdatenregister, under the
 [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0)
